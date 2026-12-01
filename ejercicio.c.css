@@ -1,0 +1,16 @@
+table{
+	border: 1px solid black;
+	width:100%;
+}
+.verde{
+	background-color:#66FF99;
+}
+.azul{
+	background-color:#99CCFF;
+}
+.lila{
+	background-color:#FF99FF;
+}
+.rojo{
+	color:red;
+}

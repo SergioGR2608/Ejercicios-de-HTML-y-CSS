@@ -1,0 +1,38 @@
+body{
+	background-color:gray;	
+}
+#p1{
+	font-size:xx-large;
+	color:#000000;
+	font-weight:bold;
+}
+#p2{
+	font-size:xx-large;
+	color:#FFFFFF;
+	font-weight:bold;
+}
+#p3{
+	font-size:xx-large;
+	color:#FF0000;
+	font-weight:bold;
+}
+#p4{
+	font-size:xx-large;
+	color:#00FF00;
+	font-weight:bold;
+}
+#p5{
+	font-size:xx-large;
+	color:#0000FF;
+	font-weight:bold;
+}
+#p6{
+	font-size:xx-large;
+	color:#FFFF00;
+	font-weight:bold;
+}
+#p7{
+	font-size:xx-large;
+	color:#FF00FF;
+	font-weight:bold;
+}
